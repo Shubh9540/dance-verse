@@ -1,0 +1,482 @@
+{
+  "common": {
+    "theme": {
+      "fontFamily": "Plus Jakarta Sans",
+      "displayFontFamily": "Playfair Display"
+    },
+    "Footer": {
+      "logo": "/main logo/logo.webp",
+      "logoAlt": "DanceVerse Dance Academy",
+      "taglineWhite": "We’ll make you fall in",
+      "taglineAccent": "love with movement",
+      "addressTitle": "Address",
+      "address": "123 Main St, New York, NY, USA",
+      "emailTitle": "Email Us",
+      "email": "info@xyz.com",
+      "emailHref": "mailto:info@xyz.com",
+      "phoneTitle": "Call Us",
+      "phone": "+1 00000 00000",
+      "phoneHref": "tel:+10000000000",
+      "socialLinks": [
+        {
+          "platform": "facebook",
+          "label": "Facebook",
+          "href": "https://www.facebook.com/"
+        },
+        {
+          "platform": "instagram",
+          "label": "Instagram",
+          "href": "https://www.instagram.com/"
+        },
+        {
+          "platform": "youtube",
+          "label": "YouTube",
+          "href": "https://www.youtube.com/"
+        },
+        {
+          "platform": "linkedin",
+          "label": "LinkedIn",
+          "href": "https://www.linkedin.com/"
+        }
+      ],
+      "copyrightPrefix": "© 2026",
+      "copyrightBrand": "DanceVerse",
+      "copyrightSuffix": "Dance Academy. All Rights Reserved.",
+      "poweredByLabel": "Lestow",
+      "poweredByUrl": "https://lestow.com/"
+    }
+  },
+  "categories": {
+    "DanceVerse": {
+      "sections": {
+        "Header": {
+          "variants": {
+            "DanceVerseHeader2": {
+              "logo": "/main logo/logo.webp",
+              "logoAlt": "DanceVerse Dance Academy",
+              "navLinks": [
+                {
+                  "label": "Home",
+                  "href": "/#hero"
+                },
+                {
+                  "label": "About Us",
+                  "href": "/#about"
+                },
+                {
+                  "label": "Programs",
+                  "href": "/#services"
+                },
+                {
+                  "label": "Why Us",
+                  "href": "/#why-choose"
+                },
+                {
+                  "label": "Instructors",
+                  "href": "/#team"
+                },
+                {
+                  "label": "Gallery",
+                  "href": "/#gallery"
+                },
+                {
+                  "label": "FAQs",
+                  "href": "/#faq"
+                }
+              ],
+              "ctaLabel": "Contact Us",
+              "ctaHref": "/#contact"
+            }
+          }
+        },
+        "Hero": {
+          "variants": {
+            "DanceVerseHero2": {
+              "eyebrow": "DANCE ACADEMY",
+              "headlineWhite": "Find Your Rhythm.",
+              "headlineAccent": "Express Your Passion.",
+              "subtitle": "Learn, train and grow with expert guidance in a vibrant and supportive dance environment.",
+              "image": "/images/dance/hero-studio-dancers.jpg",
+              "imageAlt": "Dancers performing choreography in the DanceVerse studio"
+            }
+          }
+        },
+        "AboutUs": {
+          "variants": {
+            "DanceVerseAboutUs2": {
+              "eyebrow": "ABOUT US",
+              "titleWhite": "Our studio is perfect for",
+              "titleAccent": "every dancer",
+              "highlightBrand": "DanceVerse",
+              "paragraph1": "At DanceVerse, we create a vibrant and inclusive space where dancers of all ages and skill levels can learn, grow and express themselves.",
+              "paragraph2": "With expert guidance, modern facilities and a passion for dance, we help you build confidence, improve your skills and enjoy the true art of movement.",
+              "showcaseImages": [
+                {
+                  "image": "/images/dance/about-bollywood-solo.jpg",
+                  "alt": "Expressive studio dancer in vibrant magenta lighting",
+                  "styleLabel": "Bollywood"
+                },
+                {
+                  "image": "/images/dance/about-classical.jpg",
+                  "alt": "Classical Bharatanatyam dancer in silk attire",
+                  "styleLabel": "Classical"
+                },
+                {
+                  "image": "/images/dance/about-breakdance.jpg",
+                  "alt": "Breakdancer performing a one-handed handstand freeze",
+                  "styleLabel": "Hip-Hop & B-Boying"
+                },
+                {
+                  "image": "/images/dance/about-contemporary-duet.jpg",
+                  "alt": "Contemporary dance duo performing an expressive pose",
+                  "styleLabel": "Contemporary"
+                },
+                {
+                  "image": "/images/dance/service-salsa.jpg",
+                  "alt": "Latin Salsa dance partners in stage lighting",
+                  "styleLabel": "Salsa & Latin"
+                }
+              ]
+            }
+          }
+        },
+        "Services": {
+          "variants": {
+            "DanceVerseServices2": {
+              "eyebrow": "OUR SERVICES",
+              "titleWhite": "Explore Our",
+              "titleAccent": "Dance Programs",
+              "items": [
+                {
+                  "title": "Hip-Hop Dance",
+                  "description": "Build style, rhythm and confidence with high-energy hip-hop moves.",
+                  "image": "/images/dance/service-hiphop.jpg",
+                  "alt": "Male hip-hop dancer performing a dynamic floor pose"
+                },
+                {
+                  "title": "Contemporary Dance",
+                  "description": "Express yourself through fluid movement and creative techniques.",
+                  "image": "/images/dance/service-contemporary.jpg",
+                  "alt": "Female contemporary dancer in flowing lavender dress"
+                },
+                {
+                  "title": "Bollywood Dance",
+                  "description": "Learn energetic, expressive and popular Bollywood dance styles.",
+                  "image": "/images/dance/service-bollywood.jpg",
+                  "alt": "Bollywood dancer in vibrant magenta and gold lehenga"
+                },
+                {
+                  "title": "Kids Dance",
+                  "description": "Fun and engaging dance classes designed for young learners.",
+                  "image": "/images/dance/service-kids.jpg",
+                  "alt": "Young kids enjoying a colorful hip-hop dance class"
+                },
+                {
+                  "title": "Salsa Dance",
+                  "description": "Learn energetic and stylish Salsa moves with proper technique and rhythm.",
+                  "image": "/images/dance/service-salsa.jpg",
+                  "alt": "Couple dancing passionate Salsa on stage"
+                },
+                {
+                  "title": "Bachata Dance",
+                  "description": "Experience the smooth, romantic and soulful moves of Bachata with expert guidance.",
+                  "image": "/images/dance/service-bachata.jpg",
+                  "alt": "Couple dancing smooth Bachata in studio lighting"
+                },
+                {
+                  "title": "Ballet Dance",
+                  "description": "Build strength, flexibility, and grace with professional Ballet training.",
+                  "image": "/images/dance/service-ballet.jpg",
+                  "alt": "Graceful ballet dancer en pointe in a white and pink tutu"
+                },
+                {
+                  "title": "Classical Dance",
+                  "description": "Master traditional dance forms like Bharatanatyam, Kathak, and Odissi with expert mentorship.",
+                  "image": "/images/dance/service-classical.jpg",
+                  "alt": "Indian classical dancer performing a traditional mudra"
+                }
+              ]
+            }
+          }
+        },
+        "WhyChooseUs": {
+          "variants": {
+            "DanceVerseWhyChooseUs2": {
+              "eyebrow": "WHY CHOOSE US",
+              "titleWhite": "Why Choose",
+              "titleAccent": "DanceVerse",
+              "tagline": "Learn  •  Dance  •  Grow",
+              "bullets": [
+                "Expert & Professional Instructors",
+                "A Wide Range of Dance Styles",
+                "Personalized Training Programs",
+                "Fun, Safe and Supportive Environment"
+              ],
+              "centerImage": "/images/dance/why-choose-dancer.jpg",
+              "centerImageAlt": "Street dancer jumping in front of a glowing purple neon ring",
+              "features": [
+                {
+                  "icon": "instructors",
+                  "title": "Expert Instructors",
+                  "description": "Learn from experienced and passionate dance trainers."
+                },
+                {
+                  "icon": "styles",
+                  "title": "Diverse Dance Styles",
+                  "description": "Explore a variety of dance styles under one roof."
+                },
+                {
+                  "icon": "batches",
+                  "title": "Flexible Batches",
+                  "description": "Choose from multiple batches that fit your schedule."
+                },
+                {
+                  "icon": "supportive",
+                  "title": "Safe & Supportive",
+                  "description": "A friendly and encouraging environment for all learners."
+                }
+              ]
+            }
+          }
+        },
+        "Counter": {
+          "variants": {
+            "DanceVerseCounter2": {
+              "stats": [
+                {
+                  "icon": "students",
+                  "value": "5,000+",
+                  "label": "Happy Students"
+                },
+                {
+                  "icon": "instructors",
+                  "value": "20+",
+                  "label": "Expert Instructors"
+                },
+                {
+                  "icon": "years",
+                  "value": "10+ Years",
+                  "label": "of Dance Excellence"
+                },
+                {
+                  "icon": "awards",
+                  "value": "50+",
+                  "label": "Awards & Recognitions"
+                }
+              ]
+            }
+          }
+        },
+        "Team": {
+          "variants": {
+            "DanceVerseTeam2": {
+              "eyebrow": "OUR TEAM",
+              "titleWhite": "Meet Our",
+              "titleAccent": "Expert Instructors",
+              "subtitle": "A passionate team of professional dancers and trainers dedicated to bringing out the best in every student.",
+              "members": [
+                {
+                  "name": "Rohan Malhotra",
+                  "role": "Hip-Hop Instructor",
+                  "image": "/images/dance/team-rohan.jpg",
+                  "alt": "Rohan Malhotra — Hip-Hop Instructor"
+                },
+                {
+                  "name": "Ishita Verma",
+                  "role": "Contemporary Instructor",
+                  "image": "/images/dance/team-ishita.jpg",
+                  "alt": "Ishita Verma — Contemporary Instructor"
+                },
+                {
+                  "name": "Arnav Khanna",
+                  "role": "Bachata Instructor",
+                  "image": "/images/dance/team-arnav.jpg",
+                  "alt": "Arnav Khanna — Bachata Instructor"
+                },
+                {
+                  "name": "Meera Iyer",
+                  "role": "Classical Dance Mentor",
+                  "image": "/images/dance/team-meera.jpg",
+                  "alt": "Meera Iyer — Classical Dance Mentor"
+                }
+              ]
+            }
+          }
+        },
+        "VideoShowcase": {
+          "variants": {
+            "DanceVerseVideoShowcase2": {
+              "posterImage": "/images/dance/video-studio-reel.jpg",
+              "posterAlt": "DanceVerse studio crew performing synchronized choreography",
+              "videoUrl": "https://www.youtube.com/embed/dQw4w9WgXcQ?autoplay=1",
+              "modalTitle": "DanceVerse Studio Showcase Reel",
+              "playLabel": "Play DanceVerse Studio Showcase"
+            }
+          }
+        },
+        "Gallery": {
+          "variants": {
+            "DanceVerseGallery2": {
+              "eyebrow": "OUR GALLERY",
+              "titleWhite": "Moments from Our",
+              "titleAccent": "Dance Academy",
+              "subtitle": "Explore the energy, talent, and passion through our academy gallery.",
+              "items": [
+                {
+                  "image": "/images/dance/gallery-1.jpg",
+                  "alt": "Hip-hop dancer in pink hoodie reaching toward camera",
+                  "caption": "Street Style & Hip-Hop Expressions"
+                },
+                {
+                  "image": "/images/dance/gallery-2.jpg",
+                  "alt": "Dance crew performing synchronized stage choreography",
+                  "caption": "Main Studio Crew Rehearsal"
+                },
+                {
+                  "image": "/images/dance/gallery-3.jpg",
+                  "alt": "Breakdancer performing an air-freeze move",
+                  "caption": "B-Boying & Power Moves Workshop"
+                },
+                {
+                  "image": "/images/dance/gallery-4.jpg",
+                  "alt": "Three dancers in colorful hoodies dancing together",
+                  "caption": "Youth & Kids Street Batch"
+                },
+                {
+                  "image": "/images/dance/about-breakdance.jpg",
+                  "alt": "Breakdancer executing a one-hand freeze",
+                  "caption": "Freestyle & Acro Mastery"
+                },
+                {
+                  "image": "/images/dance/service-classical.jpg",
+                  "alt": "Classical dancer performing traditional mudra",
+                  "caption": "Classical Heritage Showcase"
+                },
+                {
+                  "image": "/images/dance/gallery-5.jpg",
+                  "alt": "Ballet dancer in lavender tutu under spotlight",
+                  "caption": "Ballet Technique & Grace"
+                },
+                {
+                  "image": "/images/dance/gallery-2.jpg",
+                  "alt": "Hip-hop crew performing synchronized stage routine",
+                  "caption": "Stage Crew Formation"
+                },
+                {
+                  "image": "/images/dance/video-studio-reel.jpg",
+                  "alt": "Full studio ensemble choreography session",
+                  "caption": "Annual Showcase Ensemble"
+                },
+                {
+                  "image": "/images/dance/gallery-6.jpg",
+                  "alt": "Couple performing a dramatic Salsa dip",
+                  "caption": "Latin Salsa & Bachata Night"
+                }
+              ]
+            }
+          }
+        },
+        "Faq": {
+          "variants": {
+            "DanceVerseFaq2": {
+              "eyebrow": "FAQs",
+              "titleWhite": "Frequently Asked",
+              "titleAccent": "Questions",
+              "subtitle": "Find quick answers to common questions about our dance classes, enrollment, and more.",
+              "image": "/images/dance/faq-dancers-pair.jpg",
+              "imageAlt": "Two hip-hop dancers posing in front of a pink neon ring",
+              "items": [
+                {
+                  "question": "1. What dance styles do you offer?",
+                  "answer": "We offer a wide range of dance styles including Hip-Hop, Contemporary, Classical, Bollywood, Salsa, Bachata, Ballet, and Kids Dance."
+                },
+                {
+                  "question": "2. Do you offer classes for beginners?",
+                  "answer": "Yes! We have dedicated beginner batches across all styles where our instructors focus on rhythm, basic footwork, and building confidence step by step."
+                },
+                {
+                  "question": "3. What is the class duration?",
+                  "answer": "Each regular dance session runs for 60 minutes, including warm-up, technique drills, choreography practice, and cool-down."
+                },
+                {
+                  "question": "4. Is there an age limit for joining?",
+                  "answer": "Not at all! We welcome kids from age 5+, teens, and adults of all ages with age-appropriate and skill-leveled batches."
+                },
+                {
+                  "question": "5. How can I enroll in a class?",
+                  "answer": "You can enroll by filling out the Contact Us form below or calling our studio desk to book a trial class and choose your preferred batch."
+                }
+              ]
+            }
+          }
+        },
+        "Contact": {
+          "variants": {
+            "DanceVerseContact2": {
+              "eyebrow": "CONTACT US",
+              "titleWhite": "Have a",
+              "titleAccent": "Cool Project?",
+              "titleEnd": "Get in Touch!",
+              "image": "/images/dance/contact-dancer-pose.jpg",
+              "imageAlt": "Dancer posing on dark reflective studio floor with pink smoke",
+              "namePlaceholder": "Your Name",
+              "phonePlaceholder": "Your Phone",
+              "emailPlaceholder": "Your Email Address",
+              "subjectPlaceholder": "Subject",
+              "messagePlaceholder": "How can we help you? Feel free to get in touch!",
+              "submitLabel": "Get in Touch",
+              "successMessage": "Thank you for reaching out! Our DanceVerse studio team will contact you shortly.",
+              "errorMessage": "Please fill in your name, email address, and message before submitting."
+            }
+          }
+        }
+      }
+    }
+  },
+  "pages": {
+    "home": {
+      "components": [
+        {
+          "key": "Hero",
+          "component": "DanceVerseHero2"
+        },
+        {
+          "key": "AboutUs",
+          "component": "DanceVerseAboutUs2"
+        },
+        {
+          "key": "Services",
+          "component": "DanceVerseServices2"
+        },
+        {
+          "key": "WhyChooseUs",
+          "component": "DanceVerseWhyChooseUs2"
+        },
+        {
+          "key": "Counter",
+          "component": "DanceVerseCounter2"
+        },
+        {
+          "key": "Team",
+          "component": "DanceVerseTeam2"
+        },
+        {
+          "key": "VideoShowcase",
+          "component": "DanceVerseVideoShowcase2"
+        },
+        {
+          "key": "Gallery",
+          "component": "DanceVerseGallery2"
+        },
+        {
+          "key": "Faq",
+          "component": "DanceVerseFaq2"
+        },
+        {
+          "key": "Contact",
+          "component": "DanceVerseContact2"
+        }
+      ]
+    }
+  }
+}
